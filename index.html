@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lemos - Hub</title>
+    <link rel="icon" href="image-anime.png" type="image/png">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+    body {
+        font-family: "Outfit", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+        background-color: #f0f0f0;
+        margin: 0;
+        padding: 0;
+    }
+    .main-content {
+        text-align: center;
+        width: 90%;
+        max-width: 700px; /* padrão desktop */
+       
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 25px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.356);
+    }
+
+    .avatar img {
+        width: 150px; /* padrão desktop */
+        height: auto;
+        border-radius: 50%;
+    }
+    h1 {
+        color: #333;
+    }
+    p {
+        color: #555;
+    }
+    ul {
+        list-style-type: none;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    li {
+        margin-bottom: 12px;
+        padding: 14px;
+        background-color: #007bff;
+        border-radius: 25px;
+        width: 100%;
+        max-width: 600px;
+        transition: all 0.2s ease-in-out;
+    }
+    li:hover {
+        transform: scale(1.03);
+        transition: all 0.2s ease-in-out;
+        cursor: pointer;
+        border-radius: 12px;
+        background-color: #002c5a;
+        font-weight: 600;
+    }
+    a {
+        color: white;
+        text-decoration: none;
+        font-size: 22px;
+    }
+    /*a:hover {
+        text-decoration: underline;
+    }*/
+    .main-footer {
+        text-align: center;
+        /*padding: 15px;*/
+        background-color: #333;
+        color: #fff;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+    }
+    .main-footer p {
+        color: #ffffff;
+    }
+    @media (max-width: 480px) {
+        .main-content {
+            margin: 50px auto auto; /* espaço para footer */
+            max-width: 95%;
+            padding: 15px;
+            margin: 20px auto 140px auto;
+        }
+
+        .avatar img {
+            width: 100px;
+        }
+
+        li {
+            padding: 12px;
+        }
+
+        h1 {
+            font-size: 24px;
+        }
+
+        h5 {
+            font-size: 14px;
+        }
+
+        a {
+            font-size: 16px;
+        }
+        .main-footer {
+            font-size: 13px;
+        }
+    }
+    @media (min-width: 1024px) {
+        .main-content {
+            margin: 10px auto auto; /* espaço para footer */
+            max-width: 900px;
+            padding: 30px;
+        }
+
+        .avatar img {
+            width: 200px;
+        }
+
+        li {
+            padding: 18px;
+            font-size: 22px;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        h5 {
+            font-size: 18px;
+        }
+    }
+</style>
+<body>
+    <div class="main-content">
+        <div class="avatar">
+            <img src="https://avatars.githubusercontent.com/u/75500399?v=4" alt="Avatar" width="150" height="150" style="border-radius: 50%;">
+            <p>@gabelemos</p>
+        </div>
+        <h1>Olá! 🙂</h1>
+        <h5>Dá uma olhada nos links abaixo: </h5>
+        <ul>
+            <li><a href="https://medium.com/@olemosdev" target="_blank">Artigos</a></li>
+            <li><a href="https://github.com/gabelemos" target="_blank">Github</a></li>
+            <li><a href="https://linkedin.com/in/gabelemos" target="_blank">Linkedin</a></li>
+            <li><a href="contact.html">Fala comigo!</a></li>
+        </ul>
+    </div>
+    <div class="main-footer">
+        <p>&copy; 2026 Lemos. Desenvolvido por Gabriel Lemos.</p>
+    </div>
+</body>
+</html>
